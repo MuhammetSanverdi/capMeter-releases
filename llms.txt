@@ -87,6 +87,9 @@ plans and pricing. Each record separates the source's own date from our
 publication date. Index: https://capmeter.app/news · RSS: https://capmeter.app/news/feed.xml ·
 Method: https://capmeter.app/news/methodology
 
+- https://capmeter.app/news/codex-gpt-6-2-astra-sol-speed-modes-cost-less (2026-11-22) — OpenAI added GPT-6.2 Astra and Sol to the Codex pricing page. On included usage, Fast costs 2x (older models 2.5x) and Ultrafast 6x (older models 8x). Five-hour estimates for Plus and Business are listed.
+- https://capmeter.app/news/claude-subscription-api-credits-not-for-claude-code (2026-11-22) — Max gets $100 and Ultra $200 of Claude API credit a month; Team gets $20 or $100 per seat, pooled up to $500. It covers the API, Managed Agents and the Agent SDK, but not interactive Claude Code or extra usage.
+- https://capmeter.app/news/claude-code-fable-5-2-two-short-outages-november-2026 (2026-11-22) — Anthropic's status page logged two major incidents with elevated errors on Fable 5.2 and other models: 73 minutes on November 16 and 15 minutes on November 19, 2026. No cause was given.
 - https://capmeter.app/news/claude-fable-5-2-launch-offers (2026-11-15) — From November 9 to 16, 2026, Pro plans can spend up to 50% of their weekly limit on Fable models. Max and Ultra get one to three Fable limit resets, valid until March 8, 2027.
 - https://capmeter.app/news/codex-chatgpt-one-token-budget-plus-pro-business (2026-11-11) — OpenAI plans to count Codex and ChatGPT usage on Plus, Pro and Business against a single token-based budget from December. Instant chat is excluded; no exact date or size yet.
 - https://capmeter.app/news/codex-pro-no-five-hour-limit (2026-11-11) — OpenAI's Codex pricing documentation says Pro plans currently have no five-hour limit. Plus and Standard Business still have one, and weekly limits may apply.

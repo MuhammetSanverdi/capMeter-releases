@@ -6,7 +6,31 @@
   <atom:link href="https://capmeter.app/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Dated, source-linked records of changes to Claude and Codex usage limits, plans and pricing.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 15 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 22 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>GPT-6.2 is in Codex, and its Fast and Ultrafast modes take a smaller bite of your plan</title>
+    <link>https://capmeter.app/news/codex-gpt-6-2-astra-sol-speed-modes-cost-less</link>
+    <guid isPermaLink="true">https://capmeter.app/news/codex-gpt-6-2-astra-sol-speed-modes-cost-less</guid>
+    <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Codex</category>
+    <description>OpenAI added GPT-6.2 Astra and Sol to the Codex pricing page. On included usage, Fast costs 2x (older models 2.5x) and Ultrafast 6x (older models 8x). Five-hour estimates for Plus and Business are listed.</description>
+  </item>
+  <item>
+    <title>Max, Ultra and Team plans come with monthly Claude API credit. Claude Code can't spend it</title>
+    <link>https://capmeter.app/news/claude-subscription-api-credits-not-for-claude-code</link>
+    <guid isPermaLink="true">https://capmeter.app/news/claude-subscription-api-credits-not-for-claude-code</guid>
+    <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Claude</category>
+    <description>Max gets $100 and Ultra $200 of Claude API credit a month; Team gets $20 or $100 per seat, pooled up to $500. It covers the API, Managed Agents and the Agent SDK, but not interactive Claude Code or extra usage.</description>
+  </item>
+  <item>
+    <title>Two short outages in four days: Fable 5.2 errors hit Claude Code, the API and claude.ai on November 16 and 19</title>
+    <link>https://capmeter.app/news/claude-code-fable-5-2-two-short-outages-november-2026</link>
+    <guid isPermaLink="true">https://capmeter.app/news/claude-code-fable-5-2-two-short-outages-november-2026</guid>
+    <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Claude</category>
+    <description>Anthropic's status page logged two major incidents with elevated errors on Fable 5.2 and other models: 73 minutes on November 16 and 15 minutes on November 19, 2026. No cause was given.</description>
+  </item>
   <item>
     <title>Claude Fable 5.2 launch: a free Fable week for Pro and up to three Fable resets for Max and Ultra</title>
     <link>https://capmeter.app/news/claude-fable-5-2-launch-offers</link>
