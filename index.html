@@ -81,7 +81,7 @@
       "description": "CapMeter shows your Claude.ai and Codex (ChatGPT) usage in the macOS menu bar and turns your burn rate into a time, so you know when you'll hit the limit before you do. Works with claude.ai and Claude Code, or Codex and ChatGPT — each account tracked independently. Free 14-day trial, then a single one-time purchase.",
       "screenshot": "https://capmeter.app/og-image.jpg",
       "downloadUrl": "https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410",
-      "softwareVersion": "2.0.0",
+      "softwareVersion": "2.0.1",
       "inLanguage": "en",
       "publisher": {
         "@id": "https://capmeter.app/#org"
@@ -125,7 +125,7 @@
           "name": "How is this different from claude /usage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "/usage is computed from local session history on that machine — Claude Code's own wording — so other devices and your claude.ai usage aren't in it. CapMeter reads the account-level number instead, the one your limit actually runs on. And it's there without being asked. /usage answers when you ask it, but you only think to ask once you're already worried."
+            "text": "/usage shows your plan's session and weekly bars too, the same account-level limits CapMeter reads; the extra stats under them come from this machine's own session history. The difference is timing: /usage answers when you ask, and you only think to ask once you're already worried. CapMeter keeps the number in view, turns your pace into a time, and warns you before you run out."
           }
         },
         {
@@ -213,7 +213,7 @@
           "name": "What happens when I hit my Claude usage limit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Claude stops responding until the window resets — mid-task, if that's where you happen to be. There's no warning beforehand, which is the reason this app exists. CapMeter's job is to make that moment predictable rather than sudden: it turns your burn rate into a time, \"limit in ~1h 18m\", and can alert you at thresholds you choose, so you can wrap up or switch to a lighter model while there's still room to."
+            "text": "Claude stops responding until the window resets — mid-task, if that's where you happen to be. You can wait for the reset, use a one-time limit reset if Anthropic has given your account one (Settings → Usage → \"Reset for free\"), or keep going on extra usage, billed per token on paid plans. CapMeter's job is to make that moment predictable rather than sudden: it turns your burn rate into a time, \"limit in ~1h 18m\", and can alert you at thresholds you choose, so you can wrap up or switch to a lighter model while there's still room to."
           }
         },
         {
@@ -1015,7 +1015,7 @@
     <a href="/news">News</a>
   </div>
   <!-- APPSTORE-CTA — yayında href'i App Store linkiyle değiştir (kanal takibi için ?ct=… ekle) -->
-  <a class="nav-cta" data-appstore href="#pricing"><svg viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true" style="height:15px;width:auto;display:block;margin-top:-2px;flex-shrink:0"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76.5 0-103.7 40.8-165.9 40.8s-105.6-57.8-155.5-127.4c-58.3-81.3-105.9-207.6-105.9-329.1 0-193.9 126.1-296.6 250.1-296.6 65.9 0 120.9 43.3 162.2 43.3 39.5 0 101.1-45.9 176.3-45.9 28.5 0 130.9 2.6 198.3 99.2zm-234-181.5c31.1-36.9 53.1-88.1 53.1-139.3 0-7.1-.6-14.3-1.9-20.1-50.6 1.9-110.8 33.7-147.1 75.8-28.5 32.4-55.1 83.6-55.1 135.5 0 7.8 1.3 15.6 1.9 18.1 3.2.6 8.4 1.3 13.6 1.3 45.4 0 103.5-30.4 135.5-71.3z"/></svg><span class="nav-cta-full">Get on the App Store</span><!-- Kısa etiket "App Store" değil "Get": eylemi koruyor ve App Store'un kendi kurulum butonundaki kelime. Logo yanındayken nereye gittiği zaten belli. --><span class="nav-cta-short">Get</span></a>
+  <a class="nav-cta" data-appstore href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410?pt=129193240&amp;ct=site"><svg viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true" style="height:15px;width:auto;display:block;margin-top:-2px;flex-shrink:0"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76.5 0-103.7 40.8-165.9 40.8s-105.6-57.8-155.5-127.4c-58.3-81.3-105.9-207.6-105.9-329.1 0-193.9 126.1-296.6 250.1-296.6 65.9 0 120.9 43.3 162.2 43.3 39.5 0 101.1-45.9 176.3-45.9 28.5 0 130.9 2.6 198.3 99.2zm-234-181.5c31.1-36.9 53.1-88.1 53.1-139.3 0-7.1-.6-14.3-1.9-20.1-50.6 1.9-110.8 33.7-147.1 75.8-28.5 32.4-55.1 83.6-55.1 135.5 0 7.8 1.3 15.6 1.9 18.1 3.2.6 8.4 1.3 13.6 1.3 45.4 0 103.5-30.4 135.5-71.3z"/></svg><span class="nav-cta-full">Get on the App Store</span><!-- Kısa etiket "App Store" değil "Get": eylemi koruyor ve App Store'un kendi kurulum butonundaki kelime. Logo yanındayken nereye gittiği zaten belli. --><span class="nav-cta-short">Get</span></a>
 </nav>
 
 <!-- Hero -->
@@ -1060,7 +1060,7 @@
       </svg>
     </button>
     <!-- APPSTORE-CTA -->
-    <a class="btn-cta" data-appstore href="#pricing">
+    <a class="btn-cta" data-appstore href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410?pt=129193240&amp;ct=site">
       <!-- Apple logosu inline SVG: metin glifi (U+F8FF) özel kullanım alanında olduğu
            için Android/Windows/Linux'ta tofu kutusu çıkıyordu. SVG her yerde çiziliyor
            ve currentColor ile butonun beyazını alıyor. -->
@@ -1499,8 +1499,8 @@
   <div class="privacy-strip glass">
     <div class="lock"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
     <h3>Your data stays on your Mac</h3>
-    <p>CapMeter reads usage from your own Claude.ai or Codex session and keeps everything on-device. Your session credentials are encrypted in the macOS Keychain, and the app talks only to claude.ai or chatgpt.com — plus any Slack, Discord or HTTP webhook you set up yourself. No servers of ours, no analytics, no tracking, no backend. It never accesses your conversations.</p>
-    <p style="margin-top:12px">You don't have to take that on trust: the app is sandboxed by the Mac App Store, and a network monitor like Little Snitch will show you the only host it ever contacts.</p>
+    <p>CapMeter reads usage from your own Claude.ai or Codex session and keeps everything on-device. Your session credentials are encrypted in the macOS Keychain, and the app talks only to Claude (claude.ai) and OpenAI (chatgpt.com, and auth.openai.com for signing in) — plus any Slack, Discord or HTTP webhook you set up yourself. No servers of ours, no analytics, no tracking, no backend. It never accesses your conversations.</p>
+    <p style="margin-top:12px">You don't have to take that on trust: the app is sandboxed by the Mac App Store, and a network monitor like Little Snitch will show you exactly which hosts it contacts.</p>
   </div>
 </section>
 
@@ -1520,7 +1520,7 @@
     <div class="pricing-price"><sup>$</sup>9.99</div>
     <p class="pricing-period">After a free 14-day trial · No subscription</p>
     <p class="pricing-period" style="margin-top:-6px">Holiday price through December 31, 2026 · $14.99 after that</p>
-    <p id="soonNote" data-live-text="macOS 12+ · Apple Silicon" style="font-size:12px;color:var(--faint);margin:-18px 0 24px;">Coming soon to the Mac App Store</p>
+    <p id="soonNote" data-live-text="macOS 12+ · Apple Silicon" style="font-size:12px;color:var(--faint);margin:-18px 0 24px;">macOS 12+ · Apple Silicon</p>
     <ul class="pricing-features">
       <li>Burn-rate limit prediction</li>
       <li>Alerts to Slack, Discord & webhooks + quiet hours</li>
@@ -1531,7 +1531,7 @@
     </ul>
     <p style="font-size:12px;color:var(--faint);margin:-16px 0 22px;line-height:1.55">The menu-bar ring, your session and 7-day windows and the frosted glass theme keep working without the unlock — the list above is what the purchase adds.</p>
     <!-- APPSTORE-CTA — yayında hem href hem etiket değişecek ("Get on the App Store") -->
-    <a class="btn-cta" data-appstore data-live-label="Get on the App Store" href="#pricing" style="width:100%">Coming soon on the Mac App Store</a>
+    <a class="btn-cta" data-appstore data-live-label="Get on the App Store" href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410?pt=129193240&amp;ct=site" style="width:100%">Get on the App Store</a>
     <p class="pricing-trial">Requires an active Claude.ai or Codex account · macOS 12+</p>
   </div>
 </section>
@@ -1550,8 +1550,8 @@
 
     <details>
       <summary>How is this different from <code>claude /usage</code>?</summary>
-      <p><code>/usage</code> is computed from local session history on that machine — Claude Code's own wording — so other devices and your claude.ai usage aren't in it. CapMeter reads the account-level number instead, the one your limit actually runs on.</p>
-      <p>And it's there without being asked. <code>/usage</code> answers when you ask it, but you only think to ask once you're already worried.</p>
+      <p><code>/usage</code> shows your plan's session and weekly bars too, the same account-level limits CapMeter reads; the extra stats under them come from this machine's own session history.</p>
+      <p>The difference is timing: <code>/usage</code> answers when you ask, and you only think to ask once you're already worried. CapMeter keeps the number in view, turns your pace into a time, and warns you before you run out.</p>
     </details>
 
     <details>
@@ -1620,7 +1620,7 @@
 
     <details>
       <summary>What happens when I hit my Claude usage limit?</summary>
-      <p>Claude stops responding until the window resets — mid-task, if that's where you happen to be. There's no warning beforehand, which is the reason this app exists.</p>
+      <p>Claude stops responding until the window resets — mid-task, if that's where you happen to be. You can wait for the reset, use a one-time limit reset if Anthropic has given your account one (Settings → Usage → "Reset for free"), or keep going on extra usage, billed per token on paid plans. <a href="/guides/can-you-reset-claude-usage-limit-early">More on each option</a>.</p>
       <p>CapMeter's job is to make that moment predictable rather than sudden: it turns your burn rate into a time, "limit in ~1h 18m", and can alert you at thresholds you choose, so you can wrap up or switch to a lighter model while there's still room to.</p>
     </details>
 
@@ -1642,7 +1642,7 @@
     The trial settles this better than a landing page can: 14 days with everything unlocked, before any money changes hands.
   </p>
   <!-- APPSTORE-CTA — yayında href değişecek (kanal takibi için ?ct=… ekle) -->
-  <a class="btn-cta" data-appstore href="#pricing" style="display:inline-flex"><svg viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"
+  <a class="btn-cta" data-appstore href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410?pt=129193240&amp;ct=site" style="display:inline-flex"><svg viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"
            style="height:18px;width:auto;display:block;margin-top:-2px;flex-shrink:0">
         <path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76.5 0-103.7 40.8-165.9 40.8s-105.6-57.8-155.5-127.4c-58.3-81.3-105.9-207.6-105.9-329.1 0-193.9 126.1-296.6 250.1-296.6 65.9 0 120.9 43.3 162.2 43.3 39.5 0 101.1-45.9 176.3-45.9 28.5 0 130.9 2.6 198.3 99.2zm-234-181.5c31.1-36.9 53.1-88.1 53.1-139.3 0-7.1-.6-14.3-1.9-20.1-50.6 1.9-110.8 33.7-147.1 75.8-28.5 32.4-55.1 83.6-55.1 135.5 0 7.8 1.3 15.6 1.9 18.1 3.2.6 8.4 1.3 13.6 1.3 45.4 0 103.5-30.4 135.5-71.3z"/>
       </svg>
@@ -2124,6 +2124,9 @@
      Gerisi otomatik: dört CTA'nın href'i, pricing kartındaki buton etiketi ve
      "Coming soon" notu kendiliğinden güncellenir. Gece yarısı dosya içinde
      link aramak zorunda kalmayasın diye böyle kuruldu.
+     Yayından sonra (2026-11-27) statik HTML de yayın hâline çekildi (App Store linki,
+     ct=site): JS çalıştırmayan AI/arama botları "Coming soon" görüyordu. JS hâlâ
+     ?s=<kanal>'ı ct'ye yazıyor; statik değer yalnız JS'siz varsayılan.
 
      KANAL TAKİBİ
      Sosyal paylaşımlarda siteye `?s=<kanal>` ile link ver:
