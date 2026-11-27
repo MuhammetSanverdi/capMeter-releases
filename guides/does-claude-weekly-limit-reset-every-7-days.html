@@ -22,6 +22,38 @@
   "mainEntityOfPage": "https://capmeter.app/guides/does-claude-weekly-limit-reset-every-7-days"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Claude's weekly limit reset exactly every 7 days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not reliably, going by user reports. Anthropic says your reset day and time are fixed per account, but it has not described the mechanism behind it, and some users report the weekly window coming back early."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there evidence that the weekly window resets early?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One independent monitor logged Anthropic's usage API for about 11 days in June 2026 and saw the weekly window cycle every 72 hours. A Claude Code bug report describes an early reset followed by a short week. Anthropic has neither confirmed nor explained either."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I plan a deadline around the reset countdown?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Treat the countdown as Anthropic's best estimate, not a guarantee, and leave slack on both sides. How fast you are using what is left usually matters more than the exact reset time."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="bg"></div>
@@ -51,6 +83,10 @@
 <p>Treat the "resets in" countdown you see in Claude, Claude Code, or any third-party tool (including this one) as Anthropic's own best estimate — read from the same API everyone else reads from — not as a contract you can plan a deadline around to the hour. If you're timing something important against a reset, build in slack on both sides.</p>
 <p>The more useful habit either way is to stop treating the countdown as the main number. Whether your reset lands exactly on schedule or a few hours early, it doesn't change how fast you're burning through what you have left <em>right now</em> — and that rate is usually the thing that actually determines whether you'll make it to the reset at all. <a href="/">CapMeter</a> shows both: the same reset estimate Anthropic reports, and a live burn-rate projection next to it, so a slightly-off clock doesn't leave you guessing. (You can run that same math yourself with <a href="/tools/claude-burn-rate-calculator">this free calculator</a>.)</p>
 <p>For the two built-in ways to check the raw numbers yourself, see <a href="/guides/how-to-check-claude-usage">how to check your Claude usage on Mac</a>. If you're trying to squeeze more done before a reset lands, <a href="/guides/can-you-reset-claude-usage-limit-early">here's what actually helps</a> — and what doesn't.</p>
+<h2>Quick answers</h2>
+<p><strong>Does Claude's weekly limit reset exactly every 7 days?</strong> Not reliably, going by user reports. Anthropic says your reset day and time are fixed per account, but it has not described the mechanism behind it, and some users report the weekly window coming back early.</p>
+<p><strong>Is there evidence that the weekly window resets early?</strong> One independent monitor logged Anthropic's usage API for about 11 days in June 2026 and saw the weekly window cycle every 72 hours. A Claude Code bug report describes an early reset followed by a short week. Anthropic has neither confirmed nor explained either.</p>
+<p><strong>Can I plan a deadline around the reset countdown?</strong> Treat the countdown as Anthropic's best estimate, not a guarantee, and leave slack on both sides. How fast you are using what is left usually matters more than the exact reset time.</p>
 <a class="box" href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410" style="margin-top:32px">
   <p><strong>Get CapMeter on the Mac App Store</strong> — your Claude and Codex usage in the menu bar, with a forecast of when you'll hit the limit. 14-day free trial, then $9.99 once.</p>
 </a>

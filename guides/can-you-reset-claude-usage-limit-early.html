@@ -22,6 +22,38 @@
   "mainEntityOfPage": "https://capmeter.app/guides/can-you-reset-claude-usage-limit-early"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I reset my Claude usage limit early?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if Anthropic has given your account a one-time limit reset. If it has, a \"Reset for free\" button appears under Limit resets in Settings → Usage. Otherwise nothing on your side, such as logging out or using a new device, moves the counter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use a Claude limit reset from Claude Code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not from the terminal or IDE. Use it in the web, desktop or mobile app. Because limits are shared across your account, the restored usage applies to Claude Code too."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can I do if I don't have a limit reset?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start your five-hour window earlier with a small first message, buy extra usage on a paid plan, or upgrade to Max or Ultra (Ultra has no five-hour limit on verified accounts). Running Claude Code on your own API key removes the plan cap and bills per token instead."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="bg"></div>
@@ -59,6 +91,10 @@
 <p>Contacting support for a one-off courtesy reset isn't a documented policy, and reports of it working are inconsistent enough that you shouldn't plan around it. Same for VPNs, new accounts tied to the same payment method, or anything that touches the client instead of your account — the limit lives on Anthropic's side, not yours.</p>
 <p>The reset time itself is also less exact than it looks — see <a href="/guides/does-claude-weekly-limit-reset-every-7-days">whether the weekly window really lands on schedule</a> if you're trying to plan around it precisely.</p>
 <p>Split time between Claude and Codex? Codex has its own version, called a <a href="/guides/can-you-reset-codex-usage-limit-early">banked reset</a>, which works along similar lines.</p>
+<h2>Quick answers</h2>
+<p><strong>Can I reset my Claude usage limit early?</strong> Only if Anthropic has given your account a one-time limit reset. If it has, a "Reset for free" button appears under Limit resets in Settings → Usage. Otherwise nothing on your side, such as logging out or using a new device, moves the counter.</p>
+<p><strong>Can I use a Claude limit reset from Claude Code?</strong> Not from the terminal or IDE. Use it in the web, desktop or mobile app. Because limits are shared across your account, the restored usage applies to Claude Code too.</p>
+<p><strong>What can I do if I don't have a limit reset?</strong> Start your five-hour window earlier with a small first message, buy extra usage on a paid plan, or upgrade to Max or Ultra (Ultra has no five-hour limit on verified accounts). Running Claude Code on your own API key removes the plan cap and bills per token instead.</p>
 <a class="box" href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410" style="margin-top:32px">
   <p><strong>Get CapMeter on the Mac App Store</strong> — your Claude and Codex usage in the menu bar, with a forecast of when you'll hit the limit. 14-day free trial, then $9.99 once.</p>
 </a>

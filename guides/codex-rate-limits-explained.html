@@ -22,6 +22,38 @@
   "mainEntityOfPage": "https://capmeter.app/guides/codex-rate-limits-explained"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Codex share its usage limit with ChatGPT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Today Codex draws from its own budget, shared with ChatGPT Work but separate from normal chat. OpenAI says that from December, Plus, Pro and Business plans will share one token-based allowance across ChatGPT and Codex, with Instant chat excluded."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are Codex's two usage windows?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A short window of about five hours and a longer one of about a week. On Plus and Business the five-hour window is usually the one that stops you; the weekly one is the backstop. OpenAI says Pro plans currently have no five-hour limit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I check my Codex limits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Run /usage in the Codex CLI, or open Settings → Usage on chatgpt.com. Both show how much is left and when each window resets."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="bg"></div>
@@ -54,6 +86,10 @@
 
 <h2>What actually helps</h2>
 <p>Since the caps move, watching a static number less often matters less than watching the rate you're burning through it. That's the one thing a snapshot percentage can't tell you on its own — 40% used could mean "fine" or "gone in ten minutes" depending on how fast it's dropping. <a href="/">CapMeter</a> tracks that rate continuously in the menu bar for both Codex and Claude accounts, which is the reason it exists instead of a page that just mirrors the settings screen.</p>
+<h2>Quick answers</h2>
+<p><strong>Does Codex share its usage limit with ChatGPT?</strong> Today Codex draws from its own budget, shared with ChatGPT Work but separate from normal chat. OpenAI says that from December, Plus, Pro and Business plans will share one token-based allowance across ChatGPT and Codex, with Instant chat excluded.</p>
+<p><strong>What are Codex's two usage windows?</strong> A short window of about five hours and a longer one of about a week. On Plus and Business the five-hour window is usually the one that stops you; the weekly one is the backstop. OpenAI says Pro plans currently have no five-hour limit.</p>
+<p><strong>Where can I check my Codex limits?</strong> Run /usage in the Codex CLI, or open Settings → Usage on chatgpt.com. Both show how much is left and when each window resets.</p>
 <a class="box" href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410" style="margin-top:32px">
   <p><strong>Get CapMeter on the Mac App Store</strong> — your Claude and Codex usage in the menu bar, with a forecast of when you'll hit the limit. 14-day free trial, then $9.99 once.</p>
 </a>

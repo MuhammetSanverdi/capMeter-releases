@@ -22,6 +22,38 @@
   "mainEntityOfPage": "https://capmeter.app/guides/how-to-check-codex-usage"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which Codex command shows my usage limit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "/usage. It shows your daily, weekly or cumulative token activity against your ChatGPT plan. /status only covers the current session: the active model, approval mode and remaining context."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I see Codex usage outside the terminal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On chatgpt.com, under Settings → Usage. It shows the rolling five-hour and weekly windows as percentages, with a reset time for each, from the same account-level data the CLI's /usage reads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did my Codex usage reset earlier than expected?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most likely a banked reset: a one-time reset OpenAI saves to some accounts. Confirming it refreshes both the five-hour and weekly windows."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="bg"></div>
@@ -48,6 +80,10 @@
 
 <h2>Without having to ask</h2>
 <p>Both of the above share the same gap: you see the number only when you go check it. A menu bar app can keep it visible continuously instead. <a href="/">CapMeter</a> reads your Codex session the same way it reads Claude's — as an account-level percentage with a live countdown — and shows both providers in the same popup if you use both. If you use Codex and Claude side by side, that's the actual point: one ring in the menu bar instead of two apps, or one app that only covers half of what you use. <a href="/guides/how-to-check-claude-usage">Here's the same three methods for Claude</a>, if that's the other half. (If you use more than just these two, <a href="/guides/capmeter-vs-codexbar">CodexBar covers a much wider set of providers</a> — worth knowing about even if it's not the fit for everyone.)</p>
+<h2>Quick answers</h2>
+<p><strong>Which Codex command shows my usage limit?</strong> /usage. It shows your daily, weekly or cumulative token activity against your ChatGPT plan. /status only covers the current session: the active model, approval mode and remaining context.</p>
+<p><strong>Where can I see Codex usage outside the terminal?</strong> On chatgpt.com, under Settings → Usage. It shows the rolling five-hour and weekly windows as percentages, with a reset time for each, from the same account-level data the CLI's /usage reads.</p>
+<p><strong>Why did my Codex usage reset earlier than expected?</strong> Most likely a banked reset: a one-time reset OpenAI saves to some accounts. Confirming it refreshes both the five-hour and weekly windows.</p>
 <a class="box" href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410" style="margin-top:32px">
   <p><strong>Get CapMeter on the Mac App Store</strong> — your Claude and Codex usage in the menu bar, with a forecast of when you'll hit the limit. 14-day free trial, then $9.99 once.</p>
 </a>

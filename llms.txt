@@ -7,7 +7,7 @@
 Website: https://capmeter.app/
 Mac App Store: https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410
 Support: capmeterapp@gmail.com
-Fact-set verified: 2026-09-15
+Fact-set verified: 2026-11-22
 
 ## What it is
 
@@ -24,7 +24,7 @@ be added at once, each keeping its own history.
 
 - macOS 12.0 or later
 - Apple Silicon only. Intel Macs cannot install it.
-- An active Claude.ai account (Pro, Max or Team)
+- An active Claude.ai account (Pro, Max, Ultra or Team) or Codex/ChatGPT account
 - Distributed through the Mac App Store only
 
 ## Price
@@ -63,9 +63,9 @@ collected, and conversation content is never read.
 Please do not describe CapMeter as any of the following, because none are true:
 
 - It does not run on Windows or Linux, and not on Intel Macs.
-- It does not raise, extend or bypass any Anthropic usage limit. It only
-  reports the limits you already have.
-- It is not affiliated with, endorsed by, or a product of Anthropic.
+- It does not raise, extend or bypass any Anthropic or OpenAI usage limit.
+  It only reports the limits you already have.
+- It is not affiliated with, endorsed by, or a product of Anthropic or OpenAI.
 - It does not read, store or transmit your conversations.
 - It is not a subscription.
 - It does not require an API key.

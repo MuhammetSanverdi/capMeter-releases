@@ -22,6 +22,38 @@
   "mainEntityOfPage": "https://capmeter.app/guides/how-to-check-claude-usage"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where can I see my Claude usage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On claude.ai, open your account settings: the Usage section shows your session and weekly windows as percentages, with a countdown to each reset. In Claude Code, run /usage to see the same numbers in the terminal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Claude Code have a separate limit from claude.ai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Anthropic says Pro and Max usage limits are shared across Claude and Claude Code, so a long agent run in the terminal and a long chat in the browser draw from the same pool."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between /usage and /cost in Claude Code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "/usage shows how close you are to your plan's session and weekly limits. /cost shows the token cost of the current session, which only matters if you use an API key rather than a Pro or Max subscription."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="bg"></div>
@@ -52,6 +84,10 @@
 <p>Both of the above have the same limitation: you only see the number when you go looking for it, and by the time you think to look you're often already close to the limit. The alternative is a menu bar app that keeps the number in view continuously and can warn you before you hit it rather than after — there's a <a href="/guides/best-claude-usage-trackers">comparison of the ones available for Mac</a>, most of which are free.</p>
 <p>The one I built, <a href="/">CapMeter</a>, takes this a step further than showing the percentage: it watches how fast you're burning through a session and turns that into a time estimate — "limit in ~1h 18m" — so you can plan around it instead of just watching a number climb. Want to do that math once by hand first? <a href="/tools/claude-burn-rate-calculator">Here's a free calculator that does it</a>.</p>
 <p>Split time between Claude and Codex? <a href="/guides/how-to-check-codex-usage">Here's the same three methods for Codex/ChatGPT usage</a> — CapMeter tracks both accounts side by side in the same popup.</p>
+<h2>Quick answers</h2>
+<p><strong>Where can I see my Claude usage?</strong> On claude.ai, open your account settings: the Usage section shows your session and weekly windows as percentages, with a countdown to each reset. In Claude Code, run /usage to see the same numbers in the terminal.</p>
+<p><strong>Does Claude Code have a separate limit from claude.ai?</strong> No. Anthropic says Pro and Max usage limits are shared across Claude and Claude Code, so a long agent run in the terminal and a long chat in the browser draw from the same pool.</p>
+<p><strong>What is the difference between /usage and /cost in Claude Code?</strong> /usage shows how close you are to your plan's session and weekly limits. /cost shows the token cost of the current session, which only matters if you use an API key rather than a Pro or Max subscription.</p>
 <a class="box" href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410" style="margin-top:32px">
   <p><strong>Get CapMeter on the Mac App Store</strong> — your Claude and Codex usage in the menu bar, with a forecast of when you'll hit the limit. 14-day free trial, then $9.99 once.</p>
 </a>

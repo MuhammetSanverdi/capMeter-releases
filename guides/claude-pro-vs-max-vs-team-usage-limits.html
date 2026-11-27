@@ -22,6 +22,38 @@
   "mainEntityOfPage": "https://capmeter.app/guides/claude-pro-vs-max-vs-team-usage-limits"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much more usage does Claude Max give than Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anthropic's pricing page describes Max ($100 a month) as \"5x Pro usage every 5 hours and every week\". Ultra ($200 a month) gives 10x Pro usage every week and has no five-hour limit on verified accounts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do Claude Team members share one usage pool?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Each seat has its own limit, sized by whether it is a standard or premium seat. One member hitting their limit does not reduce anyone else's."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a Team premium seat the same as Max?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not exactly. Both cost $100 a month (the premium seat when billed annually), but Max is defined as 5x Pro and a premium seat as 5x a standard seat, which is only described as more than Pro. Anthropic publishes no figure that equates the two."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="bg"></div>
@@ -100,6 +132,10 @@
 <h2>Which one to actually pick</h2>
 <p>Pro is enough for occasional-to-regular use where you're not running Claude Code continuously. Max exists specifically for the person who hits Pro's ceiling most days. Ultra is for the person running Claude Code most of the day, or whose long agent runs keep stopping at the 5-hour window rather than the weekly one. Team only makes sense once billing needs to be centralized across more than one person; picking it purely for "more usage" for a single user costs more than Max for less capacity, since Team's per-seat multiplier applies to Pro, not to Max's tiers.</p>
 <p>Whichever plan you're on, the plan itself only sets where the wall is — it doesn't tell you how fast you're approaching it. <a href="/">CapMeter</a> reads whichever plan is active on your account and turns the burn rate into a time estimate, so upgrading isn't the only lever when a session's about to run out.</p>
+<h2>Quick answers</h2>
+<p><strong>How much more usage does Claude Max give than Pro?</strong> Anthropic's pricing page describes Max ($100 a month) as "5x Pro usage every 5 hours and every week". Ultra ($200 a month) gives 10x Pro usage every week and has no five-hour limit on verified accounts.</p>
+<p><strong>Do Claude Team members share one usage pool?</strong> No. Each seat has its own limit, sized by whether it is a standard or premium seat. One member hitting their limit does not reduce anyone else's.</p>
+<p><strong>Is a Team premium seat the same as Max?</strong> Not exactly. Both cost $100 a month (the premium seat when billed annually), but Max is defined as 5x Pro and a premium seat as 5x a standard seat, which is only described as more than Pro. Anthropic publishes no figure that equates the two.</p>
 <a class="box" href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410" style="margin-top:32px">
   <p><strong>Get CapMeter on the Mac App Store</strong> — your Claude and Codex usage in the menu bar, with a forecast of when you'll hit the limit. 14-day free trial, then $9.99 once.</p>
 </a>
