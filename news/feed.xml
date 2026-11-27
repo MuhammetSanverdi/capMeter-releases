@@ -6,7 +6,23 @@
   <atom:link href="https://capmeter.app/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Dated, source-linked records of changes to Claude and Codex usage limits, plans and pricing.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 22 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Until November 30: new ChatGPT Business sign-ups get double the included usage for December</title>
+    <link>https://capmeter.app/news/chatgpt-business-signup-deadline-november-30-double-allowance</link>
+    <guid isPermaLink="true">https://capmeter.app/news/chatgpt-business-signup-deadline-november-30-double-allowance</guid>
+    <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Codex</category>
+    <description>OpenAI's pricing page offers 2x included usage and fast mode at no extra cost, for every seat, to teams that sign up for ChatGPT Business by November 30, 2026. The doubled allowance runs through December 31.</description>
+  </item>
+  <item>
+    <title>Three more short Claude outages, November 23–27: five major incidents in under two weeks</title>
+    <link>https://capmeter.app/news/claude-three-more-short-outages-november-23-27</link>
+    <guid isPermaLink="true">https://capmeter.app/news/claude-three-more-short-outages-november-23-27</guid>
+    <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+    <category>Claude</category>
+    <description>Anthropic's status page logged three more major incidents touching Claude Code: November 23 (17 minutes, many models), November 24 (18 minutes, Haiku 5.5) and November 27 (20 minutes, Fable 5.2). No causes were given.</description>
+  </item>
   <item>
     <title>GPT-6.2 is in Codex, and its Fast and Ultrafast modes take a smaller bite of your plan</title>
     <link>https://capmeter.app/news/codex-gpt-6-2-astra-sol-speed-modes-cost-less</link>

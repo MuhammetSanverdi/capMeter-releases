@@ -87,6 +87,8 @@ plans and pricing. Each record separates the source's own date from our
 publication date. Index: https://capmeter.app/news · RSS: https://capmeter.app/news/feed.xml ·
 Method: https://capmeter.app/news/methodology
 
+- https://capmeter.app/news/chatgpt-business-signup-deadline-november-30-double-allowance (2026-11-27) — OpenAI's pricing page offers 2x included usage and fast mode at no extra cost, for every seat, to teams that sign up for ChatGPT Business by November 30, 2026. The doubled allowance runs through December 31.
+- https://capmeter.app/news/claude-three-more-short-outages-november-23-27 (2026-11-27) — Anthropic's status page logged three more major incidents touching Claude Code: November 23 (17 minutes, many models), November 24 (18 minutes, Haiku 5.5) and November 27 (20 minutes, Fable 5.2). No causes were given.
 - https://capmeter.app/news/codex-gpt-6-2-astra-sol-speed-modes-cost-less (2026-11-22) — OpenAI added GPT-6.2 Astra and Sol to the Codex pricing page. On included usage, Fast costs 2x (older models 2.5x) and Ultrafast 6x (older models 8x). Five-hour estimates for Plus and Business are listed.
 - https://capmeter.app/news/claude-subscription-api-credits-not-for-claude-code (2026-11-22) — Max gets $100 and Ultra $200 of Claude API credit a month; Team gets $20 or $100 per seat, pooled up to $500. It covers the API, Managed Agents and the Agent SDK, but not interactive Claude Code or extra usage.
 - https://capmeter.app/news/claude-code-fable-5-2-two-short-outages-november-2026 (2026-11-22) — Anthropic's status page logged two major incidents with elevated errors on Fable 5.2 and other models: 73 minutes on November 16 and 15 minutes on November 19, 2026. No cause was given.

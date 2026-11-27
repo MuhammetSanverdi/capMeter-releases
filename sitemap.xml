@@ -107,13 +107,23 @@
   <!-- news:start -->
   <url>
     <loc>https://capmeter.app/news</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://capmeter.app/news/methodology</loc>
     <lastmod>2026-11-11</lastmod>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://capmeter.app/news/chatgpt-business-signup-deadline-november-30-double-allowance</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://capmeter.app/news/claude-three-more-short-outages-november-23-27</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://capmeter.app/news/codex-gpt-6-2-astra-sol-speed-modes-cost-less</loc>
@@ -137,7 +147,7 @@
   </url>
   <url>
     <loc>https://capmeter.app/news/codex-chatgpt-one-token-budget-plus-pro-business</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
