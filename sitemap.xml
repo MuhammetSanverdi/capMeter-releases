@@ -107,13 +107,18 @@
   <!-- news:start -->
   <url>
     <loc>https://capmeter.app/news</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://capmeter.app/news/methodology</loc>
     <lastmod>2026-11-11</lastmod>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://capmeter.app/news/claude-credits-one-year-shelf-life-from-december-7</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://capmeter.app/news/chatgpt-business-signup-deadline-november-30-double-allowance</loc>

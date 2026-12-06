@@ -6,7 +6,15 @@
   <atom:link href="https://capmeter.app/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Dated, source-linked records of changes to Claude and Codex usage limits, plans and pricing.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>From December 7, Claude usage credits get a one-year shelf life. The balance you already have doesn't</title>
+    <link>https://capmeter.app/news/claude-credits-one-year-shelf-life-from-december-7</link>
+    <guid isPermaLink="true">https://capmeter.app/news/claude-credits-one-year-shelf-life-from-december-7</guid>
+    <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Claude</category>
+    <description>Usage credits bought on Pro, Max or Ultra on or after December 7, 2026 expire 12 months after purchase. Credits bought before that date do not expire. The Team and Enterprise article words it differently.</description>
+  </item>
   <item>
     <title>Until November 30: new ChatGPT Business sign-ups get double the included usage for December</title>
     <link>https://capmeter.app/news/chatgpt-business-signup-deadline-november-30-double-allowance</link>
