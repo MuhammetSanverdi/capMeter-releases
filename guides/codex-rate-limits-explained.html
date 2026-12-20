@@ -16,7 +16,7 @@
   "headline": "Codex Usage Limits Explained: 5-Hour and Weekly Windows",
   "url": "https://capmeter.app/guides/codex-rate-limits-explained",
   "datePublished": "2026-09-15",
-  "dateModified": "2026-11-11",
+  "dateModified": "2026-12-17",
   "author": { "@type": "Organization", "name": "CapMeter" },
   "publisher": { "@type": "Organization", "name": "CapMeter", "logo": { "@type": "ImageObject", "url": "https://capmeter.app/icon.png" } },
   "mainEntityOfPage": "https://capmeter.app/guides/codex-rate-limits-explained"
@@ -50,6 +50,30 @@
         "@type": "Answer",
         "text": "Run /usage in the Codex CLI, or open Settings → Usage on chatgpt.com. Both show how much is left and when each window resets."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Codex free to use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OpenAI's help center lists Codex as included with ChatGPT plans, Free among them, with usage limits that depend on the plan. OpenAI points to its pricing page for the specifics and the allowance changes, so check Settings → Usage on your own account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Codex unlimited?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Every plan has a usage allowance. Plus and Business have a five-hour and a weekly window. OpenAI says Pro plans currently have no five-hour limit, which is not the same as no limit. Plus and Pro users who hit their limit can buy extra credits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much usage does a model like GPT-5.1-Codex-Max get?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OpenAI does not give a fixed number of messages per model. How fast your allowance drains depends on the model and the task: cloud tasks can use more than local messages, and Fast mode uses more of your included allowance. Watch the percentage on your account rather than counting messages."
+      }
     }
   ]
 }
@@ -68,7 +92,7 @@
 
 <main class="page glass">
 <h1>Codex Usage Limits Explained: 5-Hour and Weekly Windows</h1>
-<p class="meta">Guide · updated 2026-11-11</p>
+<p class="meta">Guide · updated 2026-12-17</p>
 
 <p>Two questions come up constantly about Codex limits: why did I get cut off when the chat sidebar said I still had messages left, and why does the number on my phone not match the number in the CLI. Both come down to the same thing — Codex usage and ChatGPT chat usage have not been the same pool. That is about to change, so the details below are dated.</p>
 
@@ -90,6 +114,9 @@
 <p><strong>Does Codex share its usage limit with ChatGPT?</strong> Today Codex draws from its own budget, shared with ChatGPT Work but separate from normal chat. OpenAI says that from December, Plus, Pro and Business plans will share one token-based allowance across ChatGPT and Codex, with Instant chat excluded.</p>
 <p><strong>What are Codex's two usage windows?</strong> A short window of about five hours and a longer one of about a week. On Plus and Business the five-hour window is usually the one that stops you; the weekly one is the backstop. OpenAI says Pro plans currently have no five-hour limit.</p>
 <p><strong>Where can I check my Codex limits?</strong> Run /usage in the Codex CLI, or open Settings → Usage on chatgpt.com. Both show how much is left and when each window resets.</p>
+<p><strong>Is Codex free to use?</strong> OpenAI's help center lists Codex as included with ChatGPT plans, Free among them, with usage limits that depend on the plan. OpenAI points to <a href="https://chatgpt.com/pricing" target="_blank" rel="noopener">its pricing page</a> for the specifics and the allowance changes, so check Settings → Usage on your own account. Source: <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener">Using Codex with your ChatGPT plan</a>.</p>
+<p><strong>Is Codex unlimited?</strong> No. Every plan has a usage allowance. Plus and Business have a five-hour and a weekly window. OpenAI says Pro plans currently have no five-hour limit, which is not the same as no limit. Plus and Pro users who hit their limit can buy extra credits.</p>
+<p><strong>How much usage does a model like GPT-5.1-Codex-Max get?</strong> OpenAI does not give a fixed number of messages per model. How fast your allowance drains depends on the model and the task: cloud tasks can use more than local messages, and Fast mode uses more of your included allowance. Watch the percentage on your account rather than counting messages. Source: <a href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits" target="_blank" rel="noopener">Understanding ChatGPT and Codex shared usage limits</a>.</p>
 <a class="box" href="https://apps.apple.com/us/app/capmeter-quota-for-claude/id6792936410?pt=129193240&amp;ct=guide-box" style="margin-top:32px">
   <p><strong>Get CapMeter on the Mac App Store</strong> — your Claude and Codex usage in the menu bar, with a forecast of when you'll hit the limit. 14-day free trial, then $9.99 once.</p>
 </a>
