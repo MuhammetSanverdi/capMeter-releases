@@ -6,7 +6,15 @@
   <atom:link href="https://capmeter.app/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Dated, source-linked records of changes to Claude and Codex usage limits, plans and pricing.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Claude Opus 5.6 is out, and usage counts at half rate until January 3</title>
+    <link>https://capmeter.app/news/claude-opus-5-6-holiday-half-rate-usage-until-january-3</link>
+    <guid isPermaLink="true">https://capmeter.app/news/claude-opus-5-6-holiday-half-rate-usage-until-january-3</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Claude</category>
+    <description>Opus 5.6 and Sonnet 5.6 launched on December 21, 2026. Until January 3 at 4 pm PT, usage on paid plans counts half toward five-hour and weekly limits, Claude Code included. One extra limit reset must be used by December 24.</description>
+  </item>
   <item>
     <title>From December 7, Claude usage credits get a one-year shelf life. The balance you already have doesn't</title>
     <link>https://capmeter.app/news/claude-credits-one-year-shelf-life-from-december-7</link>
