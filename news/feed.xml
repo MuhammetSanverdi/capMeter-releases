@@ -6,7 +6,15 @@
   <atom:link href="https://capmeter.app/news/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Dated, source-linked records of changes to Claude and Codex usage limits, plans and pricing.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Claude&#x27;s status page now measures uptime from successful requests, and rate-limit errors don&#x27;t count</title>
+    <link>https://capmeter.app/news/claude-status-page-uptime-from-successful-requests</link>
+    <guid isPermaLink="true">https://capmeter.app/news/claude-status-page-uptime-from-successful-requests</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    <category>Claude</category>
+    <description>Since December 11, 2026, Claude&#x27;s status page calculates uptime from the share of requests that succeed, separately for API model classes, claude.ai and Claude Code. 529 errors count as failures; 429 rate-limit errors are excluded.</description>
+  </item>
   <item>
     <title>Claude Opus 5.6 is out, and usage counts at half rate until January 3</title>
     <link>https://capmeter.app/news/claude-opus-5-6-holiday-half-rate-usage-until-january-3</link>
@@ -77,7 +85,7 @@
     <guid isPermaLink="true">https://capmeter.app/news/codex-chatgpt-one-token-budget-plus-pro-business</guid>
     <pubDate>Wed, 11 Nov 2026 12:00:00 +0000</pubDate>
     <category>Codex</category>
-    <description>OpenAI plans to count Codex and ChatGPT usage on Plus, Pro and Business against a single token-based budget from December. Instant chat is excluded; no exact date or size yet.</description>
+    <description>Since December 14, 2026, OpenAI has been rolling out one shared, token-based allowance for Codex and ChatGPT on Plus, Pro and Business. Instant chat is excluded; no size published.</description>
   </item>
   <item>
     <title>Codex on ChatGPT Pro currently has no five-hour limit</title>
