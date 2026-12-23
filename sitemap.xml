@@ -116,6 +116,11 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://capmeter.app/news/claude-codex-limit-changes-timeline</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://capmeter.app/news/claude-status-page-uptime-from-successful-requests</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.7</priority>
